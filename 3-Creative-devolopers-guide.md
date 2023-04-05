@@ -13,10 +13,10 @@ Deze We ♥ Web presentatie ging over toegankelijkheid. Veel award winning websi
 Er is een youtuber die benoemd is om de goede website's die hij maakt, Dit is [Yuri Artiukh](https://github.com/akella) met zijn youtube kanaal [Yuri Artiukh](https://www.youtube.com/channel/UCDo7RTzizoOdPjY8A-xDR7g). We hebben ook naar de oude en nieuwe website van [Cyd](https://github.com/Sidstumple) bekeken en getest op toegankelijkheid. 
 
 Hier zijn nog Tips die je kunt gebruiken als je een website maakt.
-Rethink your defaults, your resets, your go-to code snippets
-Add text alternatives to letter/word/line animations
-Consider native functionality in virtual scrolling libraries
-Respect user settings with animations
+* Rethink your defaults, your resets, your go-to code snippets
+* Add text alternatives to letter/word/line animations
+* Consider native functionality in virtual scrolling libraries
+* Respect user settings with animations
 
 ![20230405_150057](https://user-images.githubusercontent.com/112861160/230088181-c4acb239-809e-4302-b330-4e4f4fa10bc6.jpg)
 
