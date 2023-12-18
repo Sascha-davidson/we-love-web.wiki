@@ -1,0 +1,1 @@
+Ik heb een presentatie gekeken van Julie Miocene. In deze precentatie heeft ze het er over gehad hoe lastig css animaties zijn en waarom het zo lastig is (kleine geschiedenis les). Verder liet ze veel voorbeelden zien van wat zij en andere animators hebben gemaakt. Het was cool om te zien wat je allemaal kan maken met css.
